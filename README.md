@@ -244,7 +244,26 @@ fastmcp call $url multiply a=6 b=7
 fastmcp call $url divide a=10 b=4
 ```
 
-Expected results: `5.0`, `5.0`, `42.0` and `2.5`.
+Expected output of `fastmcp list`:
+
+```text
+(.venv) PS> fastmcp list https://calculator-environment.nicegrass-227f97e1.switzerlandnorth.azurecontainerapps.io/mcp
+Tools (4)
+
+  add(a: float, b: float) -> float
+    Add two numbers.
+
+  subtract(a: float, b: float) -> float
+    Subtract the second number from the first.
+
+  multiply(a: float, b: float) -> float
+    Multiply two numbers.
+
+  divide(a: float, b: float) -> float
+    Divide the first number by the second.
+```
+
+Expected results of the four `fastmcp call` commands: `5.0`, `5.0`, `42.0` and `2.5`.
 
 ### MCP Inspector (requires Node.js)
 
